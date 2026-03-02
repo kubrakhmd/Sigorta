@@ -1,0 +1,15 @@
+D:\New folder\SigortaSon\src\Core\SigortaSon.Domain\bin\Debug\net8.0\SigortaSon.Domain.deps.json
+D:\New folder\SigortaSon\src\Core\SigortaSon.Domain\bin\Debug\net8.0\SigortaSon.Domain.runtimeconfig.json
+D:\New folder\SigortaSon\src\Core\SigortaSon.Domain\bin\Debug\net8.0\SigortaSon.Domain.dll
+D:\New folder\SigortaSon\src\Core\SigortaSon.Domain\bin\Debug\net8.0\SigortaSon.Domain.pdb
+D:\New folder\SigortaSon\src\Core\SigortaSon.Domain\obj\Debug\net8.0\SigortaSon.Domain.csproj.AssemblyReference.cache
+D:\New folder\SigortaSon\src\Core\SigortaSon.Domain\obj\Debug\net8.0\SigortaSon.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\New folder\SigortaSon\src\Core\SigortaSon.Domain\obj\Debug\net8.0\SigortaSon.Domain.AssemblyInfoInputs.cache
+D:\New folder\SigortaSon\src\Core\SigortaSon.Domain\obj\Debug\net8.0\SigortaSon.Domain.AssemblyInfo.cs
+D:\New folder\SigortaSon\src\Core\SigortaSon.Domain\obj\Debug\net8.0\SigortaSon.Domain.csproj.CoreCompileInputs.cache
+D:\New folder\SigortaSon\src\Core\SigortaSon.Domain\obj\Debug\net8.0\SigortaSon.Domain.sourcelink.json
+D:\New folder\SigortaSon\src\Core\SigortaSon.Domain\obj\Debug\net8.0\SigortaSon.Domain.dll
+D:\New folder\SigortaSon\src\Core\SigortaSon.Domain\obj\Debug\net8.0\refint\SigortaSon.Domain.dll
+D:\New folder\SigortaSon\src\Core\SigortaSon.Domain\obj\Debug\net8.0\SigortaSon.Domain.pdb
+D:\New folder\SigortaSon\src\Core\SigortaSon.Domain\obj\Debug\net8.0\SigortaSon.Domain.genruntimeconfig.cache
+D:\New folder\SigortaSon\src\Core\SigortaSon.Domain\obj\Debug\net8.0\ref\SigortaSon.Domain.dll
