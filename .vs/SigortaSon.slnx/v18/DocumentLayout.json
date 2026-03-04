@@ -3,8 +3,92 @@
   "WorkspaceRootPath": "D:\\New folder\\SigortaSon\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302181117_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302181117_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EFB8A7EF-C24A-30F2-A827-B9D25D80EF5A}|src\\Infrastructure\\SigortaSon.Persistence\\SigortaSon.Persistence.csproj|d:\\new folder\\sigortason\\src\\infrastructure\\sigortason.persistence\\migrations\\20260304103938_mig2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFB8A7EF-C24A-30F2-A827-B9D25D80EF5A}|src\\Infrastructure\\SigortaSon.Persistence\\SigortaSon.Persistence.csproj|solutionrelative:src\\infrastructure\\sigortason.persistence\\migrations\\20260304103938_mig2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFB8A7EF-C24A-30F2-A827-B9D25D80EF5A}|src\\Infrastructure\\SigortaSon.Persistence\\SigortaSon.Persistence.csproj|d:\\new folder\\sigortason\\src\\infrastructure\\sigortason.persistence\\migrations\\20260302181117_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFB8A7EF-C24A-30F2-A827-B9D25D80EF5A}|src\\Infrastructure\\SigortaSon.Persistence\\SigortaSon.Persistence.csproj|solutionrelative:src\\infrastructure\\sigortason.persistence\\migrations\\20260302181117_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7162161A-384D-7B53-7C3F-CA06790BA23D}|src\\Core\\SigortaSon.Application\\SigortaSon.Application.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.application\\abstraction\\repositories\\generic\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7162161A-384D-7B53-7C3F-CA06790BA23D}|src\\Core\\SigortaSon.Application\\SigortaSon.Application.csproj|solutionrelative:src\\core\\sigortason.application\\abstraction\\repositories\\generic\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFB8A7EF-C24A-30F2-A827-B9D25D80EF5A}|src\\Infrastructure\\SigortaSon.Persistence\\SigortaSon.Persistence.csproj|d:\\new folder\\sigortason\\src\\infrastructure\\sigortason.persistence\\implementations\\repostories\\generic\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFB8A7EF-C24A-30F2-A827-B9D25D80EF5A}|src\\Infrastructure\\SigortaSon.Persistence\\SigortaSon.Persistence.csproj|solutionrelative:src\\infrastructure\\sigortason.persistence\\implementations\\repostories\\generic\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.domain\\entities\\commission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|solutionrelative:src\\core\\sigortason.domain\\entities\\commission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.domain\\entities\\insurancepolicy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|solutionrelative:src\\core\\sigortason.domain\\entities\\insurancepolicy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.domain\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|solutionrelative:src\\core\\sigortason.domain\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.domain\\entities\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|solutionrelative:src\\core\\sigortason.domain\\entities\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.domain\\entities\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|solutionrelative:src\\core\\sigortason.domain\\entities\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.domain\\entities\\base\\basenameableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|solutionrelative:src\\core\\sigortason.domain\\entities\\base\\basenameableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.domain\\entities\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|solutionrelative:src\\core\\sigortason.domain\\entities\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.domain\\entities\\notificationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|solutionrelative:src\\core\\sigortason.domain\\entities\\notificationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.domain\\enums\\operationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|solutionrelative:src\\core\\sigortason.domain\\enums\\operationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.domain\\enums\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|solutionrelative:src\\core\\sigortason.domain\\enums\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.domain\\enums\\policystatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|solutionrelative:src\\core\\sigortason.domain\\enums\\policystatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.domain\\enums\\notificationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|solutionrelative:src\\core\\sigortason.domain\\enums\\notificationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFB8A7EF-C24A-30F2-A827-B9D25D80EF5A}|src\\Infrastructure\\SigortaSon.Persistence\\SigortaSon.Persistence.csproj|d:\\new folder\\sigortason\\src\\infrastructure\\sigortason.persistence\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFB8A7EF-C24A-30F2-A827-B9D25D80EF5A}|src\\Infrastructure\\SigortaSon.Persistence\\SigortaSon.Persistence.csproj|solutionrelative:src\\infrastructure\\sigortason.persistence\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFB8A7EF-C24A-30F2-A827-B9D25D80EF5A}|src\\Infrastructure\\SigortaSon.Persistence\\SigortaSon.Persistence.csproj|d:\\new folder\\sigortason\\src\\infrastructure\\sigortason.persistence\\contexts\\appdbcontextinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFB8A7EF-C24A-30F2-A827-B9D25D80EF5A}|src\\Infrastructure\\SigortaSon.Persistence\\SigortaSon.Persistence.csproj|solutionrelative:src\\infrastructure\\sigortason.persistence\\contexts\\appdbcontextinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.domain\\entities\\systemparametr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|solutionrelative:src\\core\\sigortason.domain\\entities\\systemparametr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7162161A-384D-7B53-7C3F-CA06790BA23D}|src\\Core\\SigortaSon.Application\\SigortaSon.Application.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.application\\abstraction\\services\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7162161A-384D-7B53-7C3F-CA06790BA23D}|src\\Core\\SigortaSon.Application\\SigortaSon.Application.csproj|solutionrelative:src\\core\\sigortason.application\\abstraction\\services\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7162161A-384D-7B53-7C3F-CA06790BA23D}|src\\Core\\SigortaSon.Application\\SigortaSon.Application.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.application\\abstraction\\services\\itokenhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7162161A-384D-7B53-7C3F-CA06790BA23D}|src\\Core\\SigortaSon.Application\\SigortaSon.Application.csproj|solutionrelative:src\\core\\sigortason.application\\abstraction\\services\\itokenhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D193A8-E241-2DF1-A6B3-FC932984917E}|presentation\\SigortaSon.Api\\SigortaSon.Api.csproj|d:\\new folder\\sigortason\\presentation\\sigortason.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E3D193A8-E241-2DF1-A6B3-FC932984917E}|presentation\\SigortaSon.Api\\SigortaSon.Api.csproj|solutionrelative:presentation\\sigortason.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E3D193A8-E241-2DF1-A6B3-FC932984917E}|presentation\\SigortaSon.Api\\SigortaSon.Api.csproj|d:\\new folder\\sigortason\\presentation\\sigortason.api\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -17,10 +101,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302180929_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302180929_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E3D193A8-E241-2DF1-A6B3-FC932984917E}|presentation\\SigortaSon.Api\\SigortaSon.Api.csproj|d:\\new folder\\sigortason\\presentation\\sigortason.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{E3D193A8-E241-2DF1-A6B3-FC932984917E}|presentation\\SigortaSon.Api\\SigortaSon.Api.csproj|solutionrelative:presentation\\sigortason.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302180325_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -51,20 +131,12 @@
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302142656_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EFB8A7EF-C24A-30F2-A827-B9D25D80EF5A}|src\\Infrastructure\\SigortaSon.Persistence\\SigortaSon.Persistence.csproj|d:\\new folder\\sigortason\\src\\infrastructure\\sigortason.persistence\\contexts\\appdbcontextinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EFB8A7EF-C24A-30F2-A827-B9D25D80EF5A}|src\\Infrastructure\\SigortaSon.Persistence\\SigortaSon.Persistence.csproj|solutionrelative:src\\infrastructure\\sigortason.persistence\\contexts\\appdbcontextinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{7162161A-384D-7B53-7C3F-CA06790BA23D}|src\\Core\\SigortaSon.Application\\SigortaSon.Application.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.application\\validators\\logindtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7162161A-384D-7B53-7C3F-CA06790BA23D}|src\\Core\\SigortaSon.Application\\SigortaSon.Application.csproj|solutionrelative:src\\core\\sigortason.application\\validators\\logindtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7162161A-384D-7B53-7C3F-CA06790BA23D}|src\\Core\\SigortaSon.Application\\SigortaSon.Application.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.application\\dtos\\appusers\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7162161A-384D-7B53-7C3F-CA06790BA23D}|src\\Core\\SigortaSon.Application\\SigortaSon.Application.csproj|solutionrelative:src\\core\\sigortason.application\\dtos\\appusers\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EFB8A7EF-C24A-30F2-A827-B9D25D80EF5A}|src\\Infrastructure\\SigortaSon.Persistence\\SigortaSon.Persistence.csproj|d:\\new folder\\sigortason\\src\\infrastructure\\sigortason.persistence\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EFB8A7EF-C24A-30F2-A827-B9D25D80EF5A}|src\\Infrastructure\\SigortaSon.Persistence\\SigortaSon.Persistence.csproj|solutionrelative:src\\infrastructure\\sigortason.persistence\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E3D193A8-E241-2DF1-A6B3-FC932984917E}|presentation\\SigortaSon.Api\\SigortaSon.Api.csproj|d:\\new folder\\sigortason\\presentation\\sigortason.api\\sigortason.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
@@ -87,40 +159,12 @@
       "RelativeMoniker": "D:0:0:{7162161A-384D-7B53-7C3F-CA06790BA23D}|src\\Core\\SigortaSon.Application\\SigortaSon.Application.csproj|solutionrelative:src\\core\\sigortason.application\\dtos\\tokens\\token.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7162161A-384D-7B53-7C3F-CA06790BA23D}|src\\Core\\SigortaSon.Application\\SigortaSon.Application.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.application\\abstraction\\services\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7162161A-384D-7B53-7C3F-CA06790BA23D}|src\\Core\\SigortaSon.Application\\SigortaSon.Application.csproj|solutionrelative:src\\core\\sigortason.application\\abstraction\\services\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7162161A-384D-7B53-7C3F-CA06790BA23D}|src\\Core\\SigortaSon.Application\\SigortaSon.Application.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.application\\abstraction\\services\\itokenhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7162161A-384D-7B53-7C3F-CA06790BA23D}|src\\Core\\SigortaSon.Application\\SigortaSon.Application.csproj|solutionrelative:src\\core\\sigortason.application\\abstraction\\services\\itokenhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.domain\\enums\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|solutionrelative:src\\core\\sigortason.domain\\enums\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.domain\\entities\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|solutionrelative:src\\core\\sigortason.domain\\entities\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.domain\\entities\\base\\basenameableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|solutionrelative:src\\core\\sigortason.domain\\entities\\base\\basenameableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|d:\\new folder\\sigortason\\src\\core\\sigortason.domain\\entities\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F8939B3-FC2C-139E-0887-C978E2984669}|src\\Core\\SigortaSon.Domain\\SigortaSon.Domain.csproj|solutionrelative:src\\core\\sigortason.domain\\entities\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{CF5066C9-9B0A-6C91-EC94-BA61CFFA0019}|src\\Infrastructure\\SigortaSon.Infrastructure\\SigortaSon.Infrastructure.csproj|d:\\new folder\\sigortason\\src\\infrastructure\\sigortason.infrastructure\\serviceregistration\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CF5066C9-9B0A-6C91-EC94-BA61CFFA0019}|src\\Infrastructure\\SigortaSon.Infrastructure\\SigortaSon.Infrastructure.csproj|solutionrelative:src\\infrastructure\\sigortason.infrastructure\\serviceregistration\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EFB8A7EF-C24A-30F2-A827-B9D25D80EF5A}|src\\Infrastructure\\SigortaSon.Persistence\\SigortaSon.Persistence.csproj|d:\\new folder\\sigortason\\src\\infrastructure\\sigortason.persistence\\common\\globalqueryfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EFB8A7EF-C24A-30F2-A827-B9D25D80EF5A}|src\\Infrastructure\\SigortaSon.Persistence\\SigortaSon.Persistence.csproj|solutionrelative:src\\infrastructure\\sigortason.persistence\\common\\globalqueryfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EFB8A7EF-C24A-30F2-A827-B9D25D80EF5A}|src\\Infrastructure\\SigortaSon.Persistence\\SigortaSon.Persistence.csproj|d:\\new folder\\sigortason\\src\\infrastructure\\sigortason.persistence\\implementations\\repostories\\generic\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EFB8A7EF-C24A-30F2-A827-B9D25D80EF5A}|src\\Infrastructure\\SigortaSon.Persistence\\SigortaSon.Persistence.csproj|solutionrelative:src\\infrastructure\\sigortason.persistence\\implementations\\repostories\\generic\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EFB8A7EF-C24A-30F2-A827-B9D25D80EF5A}|src\\Infrastructure\\SigortaSon.Persistence\\SigortaSon.Persistence.csproj|d:\\new folder\\sigortason\\src\\infrastructure\\sigortason.persistence\\implementations\\services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -143,56 +187,279 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "20260304103938_mig2.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260304103938_mig2.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260304103938_mig2.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260304103938_mig2.cs",
+              "RelativeToolTip": "src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260304103938_mig2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T10:39:38.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Application\\Abstraction\\Repositories\\Generic\\IRepository.cs",
+              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Application\\Abstraction\\Repositories\\Generic\\IRepository.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Application\\Abstraction\\Repositories\\Generic\\IRepository.cs",
+              "RelativeToolTip": "src\\Core\\SigortaSon.Application\\Abstraction\\Repositories\\Generic\\IRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T10:38:54.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InsurancePolicy.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\InsurancePolicy.cs",
+              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Domain\\Entities\\InsurancePolicy.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\InsurancePolicy.cs",
+              "RelativeToolTip": "src\\Core\\SigortaSon.Domain\\Entities\\InsurancePolicy.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T10:08:20.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Commission.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\Commission.cs",
+              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Domain\\Entities\\Commission.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\Commission.cs",
+              "RelativeToolTip": "src\\Core\\SigortaSon.Domain\\Entities\\Commission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T10:12:40.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\AuditLog.cs",
+              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Domain\\Entities\\AuditLog.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\AuditLog.cs",
+              "RelativeToolTip": "src\\Core\\SigortaSon.Domain\\Entities\\AuditLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T10:14:51.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "20260302181117_mig1.cs",
               "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302181117_mig1.cs",
               "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302181117_mig1.cs",
               "ToolTip": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302181117_mig1.cs",
               "RelativeToolTip": "src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302181117_mig1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-02T18:11:17.897Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "20260302181011_mig1.cs",
-              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302181011_mig1.cs",
-              "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302181011_mig1.cs",
-              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302181011_mig1.cs",
-              "RelativeToolTip": "src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302181011_mig1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "BaseNameableEntity.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\Base\\BaseNameableEntity.cs",
+              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Domain\\Entities\\Base\\BaseNameableEntity.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\Base\\BaseNameableEntity.cs",
+              "RelativeToolTip": "src\\Core\\SigortaSon.Domain\\Entities\\Base\\BaseNameableEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-02T18:10:11.224Z",
+              "WhenOpened": "2026-03-01T12:39:59.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Domain\\Entities\\Base\\BaseEntity.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "src\\Core\\SigortaSon.Domain\\Entities\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T12:39:47.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\AppUser.cs",
+              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Domain\\Entities\\AppUser.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\AppUser.cs",
+              "RelativeToolTip": "src\\Core\\SigortaSon.Domain\\Entities\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T12:06:21.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\Role.cs",
+              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Domain\\Entities\\Role.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\Role.cs",
+              "RelativeToolTip": "src\\Core\\SigortaSon.Domain\\Entities\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:55:57.807Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "20260302180929_mig1.cs",
-              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302180929_mig1.cs",
-              "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302180929_mig1.cs",
-              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302180929_mig1.cs",
-              "RelativeToolTip": "src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302180929_mig1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Implementations\\Repostories\\Generic\\Repository.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Persistence\\Implementations\\Repostories\\Generic\\Repository.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Implementations\\Repostories\\Generic\\Repository.cs",
+              "RelativeToolTip": "src\\Infrastructure\\SigortaSon.Persistence\\Implementations\\Repostories\\Generic\\Repository.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowA0AAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-02T18:09:29.387Z",
+              "WhenOpened": "2026-03-01T12:50:59.612Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "20260302180325_mig1.cs",
-              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302180325_mig1.cs",
-              "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302180325_mig1.cs",
-              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302180325_mig1.cs",
-              "RelativeToolTip": "src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302180325_mig1.cs",
+              "DocumentIndex": 11,
+              "Title": "NotificationRule.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\NotificationRule.cs",
+              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Domain\\Entities\\NotificationRule.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\NotificationRule.cs",
+              "RelativeToolTip": "src\\Core\\SigortaSon.Domain\\Entities\\NotificationRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-02T18:03:26.144Z"
+              "WhenOpened": "2026-03-04T10:16:25.118Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 12,
+              "Title": "OperationType.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Enums\\OperationType.cs",
+              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Domain\\Enums\\OperationType.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Enums\\OperationType.cs",
+              "RelativeToolTip": "src\\Core\\SigortaSon.Domain\\Enums\\OperationType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T10:29:52.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserRoles.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Enums\\UserRoles.cs",
+              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Domain\\Enums\\UserRoles.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Enums\\UserRoles.cs",
+              "RelativeToolTip": "src\\Core\\SigortaSon.Domain\\Enums\\UserRoles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T12:30:12.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PolicyStatus.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Enums\\PolicyStatus.cs",
+              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Domain\\Enums\\PolicyStatus.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Enums\\PolicyStatus.cs",
+              "RelativeToolTip": "src\\Core\\SigortaSon.Domain\\Enums\\PolicyStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T10:28:13.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "NotificationType.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Enums\\NotificationType.cs",
+              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Domain\\Enums\\NotificationType.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Enums\\NotificationType.cs",
+              "RelativeToolTip": "src\\Core\\SigortaSon.Domain\\Enums\\NotificationType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T10:30:57.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SystemParametr.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\SystemParametr.cs",
+              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Domain\\Entities\\SystemParametr.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\SystemParametr.cs",
+              "RelativeToolTip": "src\\Core\\SigortaSon.Domain\\Entities\\SystemParametr.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T10:17:19.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Contexts\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Persistence\\Contexts\\AppDbContext.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Contexts\\AppDbContext.cs",
+              "RelativeToolTip": "src\\Infrastructure\\SigortaSon.Persistence\\Contexts\\AppDbContext.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAABsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T12:21:24.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AppDbContextInitializer.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Contexts\\AppDbContextInitializer.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Persistence\\Contexts\\AppDbContextInitializer.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Contexts\\AppDbContextInitializer.cs",
+              "RelativeToolTip": "src\\Infrastructure\\SigortaSon.Persistence\\Contexts\\AppDbContextInitializer.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAABkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T12:38:52.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ITokenHandler.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Application\\Abstraction\\Services\\ITokenHandler.cs",
+              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Application\\Abstraction\\Services\\ITokenHandler.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Application\\Abstraction\\Services\\ITokenHandler.cs",
+              "RelativeToolTip": "src\\Core\\SigortaSon.Application\\Abstraction\\Services\\ITokenHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T12:46:01.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IAuthenticationService.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Application\\Abstraction\\Services\\IAuthenticationService.cs",
+              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Application\\Abstraction\\Services\\IAuthenticationService.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Application\\Abstraction\\Services\\IAuthenticationService.cs",
+              "RelativeToolTip": "src\\Core\\SigortaSon.Application\\Abstraction\\Services\\IAuthenticationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T12:14:13.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\New folder\\SigortaSon\\presentation\\SigortaSon.Api\\appsettings.json",
               "RelativeDocumentMoniker": "presentation\\SigortaSon.Api\\appsettings.json",
@@ -205,7 +472,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 26,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\New folder\\SigortaSon\\presentation\\SigortaSon.Api\\Program.cs",
               "RelativeDocumentMoniker": "presentation\\SigortaSon.Api\\Program.cs",
@@ -217,7 +484,42 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 25,
+              "Title": "20260302180325_mig1.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302180325_mig1.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302180325_mig1.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302180325_mig1.cs",
+              "RelativeToolTip": "src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302180325_mig1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T18:03:26.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20260302180929_mig1.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302180929_mig1.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302180929_mig1.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302180929_mig1.cs",
+              "RelativeToolTip": "src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302180929_mig1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T18:09:29.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20260302181011_mig1.cs",
+              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302181011_mig1.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302181011_mig1.cs",
+              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302181011_mig1.cs",
+              "RelativeToolTip": "src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302181011_mig1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T18:10:11.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
               "Title": "AuthenticationController.cs",
               "DocumentMoniker": "D:\\New folder\\SigortaSon\\presentation\\SigortaSon.Api\\Controllers\\AuthenticationController.cs",
               "RelativeDocumentMoniker": "presentation\\SigortaSon.Api\\Controllers\\AuthenticationController.cs",
@@ -225,12 +527,11 @@
               "RelativeToolTip": "presentation\\SigortaSon.Api\\Controllers\\AuthenticationController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T12:37:54.019Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-01T12:37:54.019Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 29,
               "Title": "ServiceRegistration.cs",
               "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Application\\ServiceRegistration\\ServiceRegistration.cs",
               "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Application\\ServiceRegistration\\ServiceRegistration.cs",
@@ -242,7 +543,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 30,
               "Title": "RegisterDtoValidator.cs",
               "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Application\\Validators\\RegisterDtoValidator.cs",
               "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Application\\Validators\\RegisterDtoValidator.cs",
@@ -254,7 +555,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 31,
               "Title": "20260302142656_mig1.cs",
               "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302142656_mig1.cs",
               "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Persistence\\Migrations\\20260302142656_mig1.cs",
@@ -266,7 +567,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 28,
               "Title": "SigortaSon.Infrastructure.csproj",
               "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Infrastructure\\SigortaSon.Infrastructure.csproj",
               "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Infrastructure\\SigortaSon.Infrastructure.csproj",
@@ -278,7 +579,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 27,
               "Title": "TokenHandler.cs",
               "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Infrastructure\\Implementations\\Services\\TokenHandler.cs",
               "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Infrastructure\\Implementations\\Services\\TokenHandler.cs",
@@ -290,31 +591,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "AppDbContextInitializer.cs",
-              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Contexts\\AppDbContextInitializer.cs",
-              "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Persistence\\Contexts\\AppDbContextInitializer.cs",
-              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Contexts\\AppDbContextInitializer.cs",
-              "RelativeToolTip": "src\\Infrastructure\\SigortaSon.Persistence\\Contexts\\AppDbContextInitializer.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAAAA4AAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T12:38:52.44Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Contexts\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Persistence\\Contexts\\AppDbContext.cs",
-              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Contexts\\AppDbContext.cs",
-              "RelativeToolTip": "src\\Infrastructure\\SigortaSon.Persistence\\Contexts\\AppDbContext.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAAAAwAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T12:21:24.077Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 32,
               "Title": "LoginDtoValidator.cs",
               "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Application\\Validators\\LoginDtoValidator.cs",
               "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Application\\Validators\\LoginDtoValidator.cs",
@@ -326,7 +603,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 34,
               "Title": "SigortaSon.Api.http",
               "DocumentMoniker": "D:\\New folder\\SigortaSon\\presentation\\SigortaSon.Api\\SigortaSon.Api.http",
               "RelativeDocumentMoniker": "presentation\\SigortaSon.Api\\SigortaSon.Api.http",
@@ -338,7 +615,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 33,
               "Title": "LoginDto.cs",
               "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Application\\Dtos\\AppUsers\\LoginDto.cs",
               "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Application\\Dtos\\AppUsers\\LoginDto.cs",
@@ -350,7 +627,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 35,
               "Title": "AppUserConfiguration.cs",
               "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Configuration\\AppUserConfiguration.cs",
               "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Persistence\\Configuration\\AppUserConfiguration.cs",
@@ -362,7 +639,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 36,
               "Title": "AppUserProfile.cs",
               "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Application\\MappingProfile\\AppUserProfile.cs",
               "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Application\\MappingProfile\\AppUserProfile.cs",
@@ -374,7 +651,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 38,
               "Title": "Token.cs",
               "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Application\\Dtos\\Tokens\\Token.cs",
               "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Application\\Dtos\\Tokens\\Token.cs",
@@ -386,43 +663,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "IAuthenticationService.cs",
-              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Application\\Abstraction\\Services\\IAuthenticationService.cs",
-              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Application\\Abstraction\\Services\\IAuthenticationService.cs",
-              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Application\\Abstraction\\Services\\IAuthenticationService.cs",
-              "RelativeToolTip": "src\\Core\\SigortaSon.Application\\Abstraction\\Services\\IAuthenticationService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T12:14:13.683Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "ITokenHandler.cs",
-              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Application\\Abstraction\\Services\\ITokenHandler.cs",
-              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Application\\Abstraction\\Services\\ITokenHandler.cs",
-              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Application\\Abstraction\\Services\\ITokenHandler.cs",
-              "RelativeToolTip": "src\\Core\\SigortaSon.Application\\Abstraction\\Services\\ITokenHandler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T12:46:01.278Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "UserRoles.cs",
-              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Enums\\UserRoles.cs",
-              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Domain\\Enums\\UserRoles.cs",
-              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Enums\\UserRoles.cs",
-              "RelativeToolTip": "src\\Core\\SigortaSon.Domain\\Enums\\UserRoles.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T12:30:12.293Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 37,
               "Title": "TokenHandleDto.cs",
               "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Application\\Dtos\\Tokens\\TokenHandleDto.cs",
               "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Application\\Dtos\\Tokens\\TokenHandleDto.cs",
@@ -434,43 +675,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "AppUser.cs",
-              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\AppUser.cs",
-              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Domain\\Entities\\AppUser.cs",
-              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\AppUser.cs",
-              "RelativeToolTip": "src\\Core\\SigortaSon.Domain\\Entities\\AppUser.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T12:06:21.145Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "BaseNameableEntity.cs",
-              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\Base\\BaseNameableEntity.cs",
-              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Domain\\Entities\\Base\\BaseNameableEntity.cs",
-              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\Base\\BaseNameableEntity.cs",
-              "RelativeToolTip": "src\\Core\\SigortaSon.Domain\\Entities\\Base\\BaseNameableEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T12:39:59.427Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "BaseEntity.cs",
-              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\Base\\BaseEntity.cs",
-              "RelativeDocumentMoniker": "src\\Core\\SigortaSon.Domain\\Entities\\Base\\BaseEntity.cs",
-              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Core\\SigortaSon.Domain\\Entities\\Base\\BaseEntity.cs",
-              "RelativeToolTip": "src\\Core\\SigortaSon.Domain\\Entities\\Base\\BaseEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T12:39:47.96Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 39,
               "Title": "ServiceRegistration.cs",
               "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Infrastructure\\ServiceRegistration\\ServiceRegistration.cs",
               "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Infrastructure\\ServiceRegistration\\ServiceRegistration.cs",
@@ -482,7 +687,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 40,
               "Title": "GlobalQueryFilter.cs",
               "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Common\\GlobalQueryFilter.cs",
               "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Persistence\\Common\\GlobalQueryFilter.cs",
@@ -494,19 +699,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "Repository.cs",
-              "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Implementations\\Repostories\\Generic\\Repository.cs",
-              "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Persistence\\Implementations\\Repostories\\Generic\\Repository.cs",
-              "ToolTip": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Implementations\\Repostories\\Generic\\Repository.cs",
-              "RelativeToolTip": "src\\Infrastructure\\SigortaSon.Persistence\\Implementations\\Repostories\\Generic\\Repository.cs",
-              "ViewState": "AgIAADEAAAAAAAAAAAAlwD4AAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T12:50:59.612Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 41,
               "Title": "AuthenticationService.cs",
               "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\Implementations\\Services\\AuthenticationService.cs",
               "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Persistence\\Implementations\\Services\\AuthenticationService.cs",
@@ -518,7 +711,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 42,
               "Title": "ServiceRegistration.cs",
               "DocumentMoniker": "D:\\New folder\\SigortaSon\\src\\Infrastructure\\SigortaSon.Persistence\\ServiceRegistration\\ServiceRegistration.cs",
               "RelativeDocumentMoniker": "src\\Infrastructure\\SigortaSon.Persistence\\ServiceRegistration\\ServiceRegistration.cs",

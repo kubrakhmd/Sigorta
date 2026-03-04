@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SigortaSon.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a2a23a80ad7fc10cfc2c5830f3a81e88ebec95e6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5fdeb5a673be926bfa1903c393795b57c2d99cf3")]
 [assembly: System.Reflection.AssemblyProductAttribute("SigortaSon.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SigortaSon.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

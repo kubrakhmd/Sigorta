@@ -54,7 +54,7 @@ namespace SigortaSon.Persistence.Implementations.Repostories.Generic
 
         }
 
-        public async Task<T> GetByIdAsync(int id, params string[] includes)
+        public async Task<T> GetByIdAsync(Guid id, params string[] includes)
         {
             IQueryable<T> query = _table;
             if (includes != null)

@@ -18,7 +18,7 @@ namespace SigortaSon.Application.Abstractions.Repositories
           params string[]? includes
           );
 
-        Task<T> GetByIdAsync(int id, params string[] includes);
+        Task<T> GetByIdAsync(Guid id, params string[] includes);
 
         Task AddAsync(T entity);
         void Delete(T entity);
